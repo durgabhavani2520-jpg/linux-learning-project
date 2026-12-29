@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Linux Learning Project
 
@@ -13,3 +14,7 @@ This project documents my Linux learning journey.
 - Shell scripting
 
 
+=======
+# linux-learning-project
+My Linux learning and practice project
+>>>>>>> b6ef66dcfb5d843d239032359d9c36bb48f95e82
